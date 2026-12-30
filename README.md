@@ -58,7 +58,8 @@ Currently working at **TMEIC Ports** as a *Project Commissioning Engineer*, spec
 **Ingeniero de Telecomunicaciones y Desarrollador de Sistemas IoT**  
 Construyo sistemas que conectan dispositivos físicos con el mundo digital: adquiero datos de sensores y equipos industriales, los proceso en hardware embebido y los expongo a través de protocolos de comunicación fiables.
 
-Actualmente trabajo en **BSG Ingenieros** diseñando y programando sistemas de adquisición de datos sobre plataformas **Raspberry Pi** y **Arduino/ESP32**, integrando protocolos industriales en entornos reales de I+D.
+Actualmente trabajo en **TMEIC Ports** como *Ingeniero de Puesta en Marcha de Proyectos (Project Commissioning Engineer)*, especializado en el despliegue, la configuración y la validación de sistemas de software, garantizando una integración fiable entre los entornos IT/OT y un rendimiento operativo óptimo.
+
 
 **Lo que más uso:** Python · C/C++ · MQTT · Modbus · Raspberry Pi · ESP32 · InfluxDB · Grafana · Linux · Docker · Terraform
 
