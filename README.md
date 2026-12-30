@@ -3,7 +3,7 @@
 **Telematics Engineer & IoT Systems Developer**  
 I build systems that connect physical devices to the digital world — acquiring data from sensors and industrial equipment, processing it on embedded hardware, and exposing it through reliable communication protocols.
 
-Currently working at **TMEIC Ports** as a Project Commissioning Engineer, specializing in the deployment, configuration, and validation of software systems to ensure reliable IT/OT integration and operational performance.
+Currently working at **TMEIC Ports** as a *Project Commissioning Engineer*, specializing in the deployment, configuration, and validation of software systems to ensure reliable IT/OT integration and operational performance.
 
 
 ---
